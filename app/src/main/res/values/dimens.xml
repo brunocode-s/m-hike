@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base spacing scale (kept for compatibility) -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">20dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Convenience names used in layouts -->
+    <dimen name="space_small">@dimen/spacing_sm</dimen>
+    <dimen name="space_medium">@dimen/spacing_md</dimen>
+    <dimen name="space_large">@dimen/spacing_lg</dimen>
+    <dimen name="space_xlarge">@dimen/spacing_xl</dimen>
+
+    <!-- Screen padding -->
+    <dimen name="screen_side_padding">@dimen/spacing_lg</dimen>
+    <dimen name="screen_top_padding">@dimen/spacing_md</dimen>
+    <dimen name="screen_bottom_padding">@dimen/spacing_xl</dimen>
+
+    <!-- Card & button corner radii -->
+    <dimen name="card_corner">@dimen/corner_radius_md</dimen>
+    <dimen name="card_corner_large">@dimen/corner_radius_lg</dimen>
+
+    <!-- Corner radius tokens (kept for clarity) -->
+    <dimen name="corner_radius_sm">8dp</dimen>
+    <dimen name="corner_radius_md">12dp</dimen>
+    <dimen name="corner_radius_lg">20dp</dimen>
+
+    <!-- Elevations -->
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+    <dimen name="elevation_high">6dp</dimen>
+
+    <!-- Toolbar & FAB -->
+    <dimen name="toolbar_height">?attr/actionBarSize</dimen>
+    <dimen name="fab_margin">@dimen/space_large</dimen>
+
+    <!-- Text paddings -->
+    <dimen name="text_spacing_small">2dp</dimen>
+    <dimen name="text_spacing_medium">4dp</dimen>
+    <dimen name="text_spacing_large">8dp</dimen>
+
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">M-Hike</string>
+
+    <!-- Hike form / picker -->
+    <string-array name="difficulty_array">
+        <item>Easy</item>
+        <item>Moderate</item>
+        <item>Hard</item>
+    </string-array>
+
+    <string name="cd_hike_name_icon">Hike name icon</string>
+    <string name="cd_location_icon">Location icon</string>
+    <string name="cd_date_icon">Date icon</string>
+    <string name="select_date">Select date</string>
+    <string name="date">Date</string>
+    <string name="location">Location</string>
+    <string name="hike_name">Hike name</string>
+    <string name="enter_hike_details_required_fields_are_validated">Enter hike details — required fields are validated.</string>
+    <string name="add_a_new_hike">Add a new hike</string>
+    <string name="description_optional">Description (optional)</string>
+    <string name="easy_moderate_hard">Easy / Moderate / Hard</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="length_km">Length (km)</string>
+
+    <!-- Main screen -->
+    <string name="welcome_to_mhike">Welcome to M-Hike</string>
+    <string name="discover_new_trails_log_your_hikes">Discover new trails, log your hikes &amp; keep memories.</string>
+    <string name="add_hike">Add Hike</string>
+    <string name="view_hikes">View Hikes</string>
+    <string name="settings">Settings</string>
+    <string name="recent_hikes">Recent hikes</string>
+    <string name="hikes">Hikes</string>
+    <string name="distance">Distance</string>
+
+    <string name="your_stats">Your Stats</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="see_all">See all</string>
+    <string name="no_hikes_yet">No hikes yet</string>
+    <string name="start_tracking_your_adventures">Start tracking your adventures</string>
+    <string name="add_your_first_hike">Add your first hike</string>
+
+    <string name="cd_hiking_icon">Hiking icon</string>
+    <string name="cd_total_hikes_icon">Total hikes icon</string>
+    <string name="cd_total_distance_icon">Total distance icon</string>
+    <string name="cd_no_hikes_icon">No hikes illustration</string>
+    <string name="cd_add_hike">Add new hike</string>
+
+    <!-- UI chrome / nav -->
+    <string name="nav_open">Open navigation</string>
+    <string name="see_all_hikes">See all hikes</string>
+
+    <!-- generic -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="parking">Parking</string>
+    <string name="parking_available">Parking available</string>
+    <string name="available">Available</string>
+    <string name="not_available">Not available</string>
+    <string name="terrain_rocky_forest">Terrain (rocky, forest...)</string>
+    <string name="preview_confirm">Preview / Confirm</string>
+    <string name="preview_hike_details_and_confirm_submission">Preview hike details and confirm submission</string>
+    <string name="open">Open</string>
+    <string name="_5_4_km_moderate">5.4 km • Moderate</string>
+    <string name="parking_yes">Parking: Yes</string>
+</resources>

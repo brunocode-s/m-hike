@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App theme: Material 3 DayNight (NoActionBar) -->
+    <style name="Theme.Mhike" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Core color mappings (must exist in colors.xml) -->
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+
+        <!-- Use our toolbar style by default -->
+
+        <!-- ensure Material components pick up correct button / card styles -->
+        <item name="materialButtonStyle">@style/Widget.Material3.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.MaterialComponents.CardView</item>
+    </style>
+
+    <!-- Toolbar style used by the layout -->
+    <style name="Widget.Mhike.TopAppBar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="titleTextAppearance">@style/TextAppearance.Mhike.TopAppBar.Title</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.Mhike.TopAppBar.Subtitle</item>
+        <item name="popupTheme">@style/ThemeOverlay.Mhike.Toolbar.Popup</item>
+    </style>
+
+    <style name="TextAppearance.Mhike.TopAppBar.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.Mhike.TopAppBar.Subtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- Popup theme for toolbar overflow menu -->
+    <style name="ThemeOverlay.Mhike.Toolbar.Popup" parent="ThemeOverlay.Material3">
+        <item name="android:popupBackground">?attr/colorSurface</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- Fallback card style if a component asks for it -->
+    <style name="Widget.MaterialComponents.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardUseCompatPadding">true</item>
+    </style>
+
+</resources>
